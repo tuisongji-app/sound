@@ -1,0 +1,20 @@
+{
+  "channels": {
+    "乃琳Queen": {
+      "live": [
+        "啊啊啊啊啊，你好.wav"
+      ],
+      "offline": [
+        "大家，晚安啦.wav"
+      ]
+    },
+    "泽音Melody": {
+      "live": [
+        "小音可爱 泽音美丽 Melody happy.wav"
+      ],
+      "offline": [
+        "音悦生宝宝，我们回家.wav"
+      ]
+    }
+  }
+}

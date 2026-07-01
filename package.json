@@ -1,0 +1,7 @@
+{
+  "name": "sound",
+  "private": true,
+  "scripts": {
+    "check": "bun scripts/check.js"
+  }
+}
